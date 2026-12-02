@@ -121,13 +121,14 @@ CANDIDATES = [
     },
     {
         "text": (
-            "My alarm went off, my phone congratulated me for waking "
-            "up, and then we both went back to sleep."
+            "I was locked out by my own smart lock, which decided I "
+            "looked suspicious and called the police on me."
         ),
-        "score": 7.0,
+        "score": 8.0,
         "note": (
-            "A likeable personification, but 'alarm' excuses are the "
-            "most stock shape of all, and the punch is gentle."
+            "A fresh gadget angle with a neat escalation — the lock "
+            "does not just fail, it reports you. Slightly weaker than "
+            "the winner because the lateness itself is left implied."
         ),
     },
 ]
